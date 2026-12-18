@@ -18,8 +18,7 @@ This repository contains an end-to-end **Marketplace Growth-to-Cash** financial 
 ## Interactive Live Deliverables
 
 * **Live Interactive Power BI Dashboard (Zero Login Required):** [Open 3-Page Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTgxYmYwNWItNzRjYS00NmQ3LTk4MjAtNmMzZTUxMDVhMmUwIiwidCI6Ijg3N2I0NDAxLTNjMGMtNGI0ZS05YjAyLTg2NjAyMjFjZmU1YyJ9)
-* **5-Year 3-Statement & Incremental DCF Model:** [`Walmart_WFS_Investment_DCF_Model.xlsx`](Walmart_WFS_Investment_DCF_Model.xlsx)
-
+* **5-Year 3-Statement & Incremental DCF Model:** Walmart_WFS_Investment_DCF_Model.xlsx
 ---
 
 ## End-to-End Data & Financial Architecture
